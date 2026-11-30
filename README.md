@@ -6,7 +6,7 @@ MSc dissertation project, Master of Science in Big Data Management and Analytics
 
 The pipeline forecasts hourly traffic volume at Dublin SCATS junctions **one hour ahead** and turns each forecast into a congestion alert (Normal Flow / Busy / Congestion Likely) shown in an interactive notebook dashboard.
 
-![Dashboard](figures/dashboard_site_6154_rf.png)
+
 
 ## Highlights
 
@@ -80,7 +80,7 @@ Place the files where the notebook's configuration cell expects them (see the in
 ## How to run
 
 1. Download the three data files above.
-2. Open `YOUR_NOTEBOOK_NAME.ipynb` in Google Colab (recommended) or a local Jupyter environment.
+2. Open `Dublin Traffic Prediction.ipynb` in Google Colab (recommended) or a local Jupyter environment.
 3. Install dependencies: `pip install -r requirements.txt`
 4. Run the cells top to bottom: ETL, EDA, machine learning, deep learning, model comparison, dashboard.
 
