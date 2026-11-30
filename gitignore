@@ -1,0 +1,26 @@
+# Large data files (download from the sources listed in the README)
+*.csv
+*.parquet
+*.geojson
+*.json
+!figures/*.json
+
+# Notebook / Python artefacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Saved models and logs
+*.h5
+*.keras
+logs/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
